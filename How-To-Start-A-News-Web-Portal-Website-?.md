@@ -1,5 +1,8 @@
 [News web development](https://brontechnology.com/web-portal-development/news-web-portal-development/) involves the process of creating and maintaining a website or web application specifically designed for delivering news content to users. 
 
+ ![NEWS PORTAL](https://github.com/BronTechnology/Web-Portal-Development/assets/54037546/b2a77957-1ca1-4a46-9d8d-dc90ff372c28)
+ 
+
 **Here are some key aspects and technologies involved in news web development:**
 
 * **Responsive Design**: News websites need to be accessible on various devices, including desktops, tablets, and mobile phones. Implementing responsive design techniques ensures that the website layout and content adapt to different screen sizes.
